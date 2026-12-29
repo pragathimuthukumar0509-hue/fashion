@@ -26,7 +26,12 @@ async function connectDB() {
        users = db.collection("house");
 
         console.log("MongoDB Connected Successfully");
+      
 
+        app.get('/', async(req, res)=>{
+            res.send("hello")
+        }
+    )
       // Register route
             app.post('/register', async (req, res) => {
                 try {
